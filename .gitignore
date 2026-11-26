@@ -1,0 +1,6 @@
+memory.json
+personal_memory.json
+__pycache__/
+*.pyc
+jarvis_backup.py
+jarvis_repair_backup.py
