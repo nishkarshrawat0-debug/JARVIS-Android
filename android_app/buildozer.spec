@@ -6,12 +6,12 @@ source.dir = .
 source.include_exts = py,json
 source.include_patterns = *.py,*.json
 version = 1.0
-requirements = python3,kivy
+requirements = python3,kivy,pyjnius,android
 p4a.branch = develop
 orientation = portrait
 fullscreen = 0
 
-android.permissions = INTERNET
+android.permissions = RECORD_AUDIO,INTERNET
 android.api = 35
 android.minapi = 24
 android.archs = arm64-v8a
